@@ -3,7 +3,6 @@ type: Entity
 unique_identifier: ENT-385
 name: OOO "Readovka.RU"
 alias_alternate_spellings: Readovka
-address: Readovka
 sanction_status: Sanctioned
 date_of_sanction: '2023-08-24'
 travel_ban: 'No'
